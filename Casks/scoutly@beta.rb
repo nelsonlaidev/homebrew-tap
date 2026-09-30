@@ -3,11 +3,11 @@ cask "scoutly@beta" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-gnu"
 
-  version "0.6.0-beta.1"
-  sha256 arm:          "2c26d22100d1280565ed837eb3ce74b5e18158be96f9c72b4a008da300a3d44d",
-         intel:        "ff244a41aa65d26247359af21381a3e4b5fa32d6d69d7445174282ba4f537522",
-         arm64_linux:  "21323942640810d0929cb9b1b482ba6b327869435af1ba6cb1e7815a79d40d29",
-         x86_64_linux: "2e679948caa8ce858ddcfb8b59b57a37891aa3c0846116fd48495fadb514569a"
+  version "0.6.0-beta.2"
+  sha256 arm:          "4155a7497f6a1216a7076505246789c543803e66d559405c9e983b679dbf4133",
+         intel:        "f49eb49073a635fa946af0fd154601d1146aa780eb259952e61e3beb6de09e91",
+         arm64_linux:  "0eab74187345d0fa755f95efe67ca03f053d15937292a9ec267904afc13c56df",
+         x86_64_linux: "c6ab48ca2a41bba987b628c598a8d0293ef206b6389a6cdf7a19a27be2a550d6"
 
   url "https://github.com/nelsonlaidev/scoutly/releases/download/v#{version}/scoutly-#{arch}-#{os}.tar.xz"
   name "Scoutly Beta"
